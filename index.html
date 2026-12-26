@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlyingPTT · AI research and tools</title>
+<meta name="description" content="Research on failure localization in video-editing agents and open-source tools for tracking agent costs.">
+<link rel="icon" href="wing.svg">
+<style>
+body{margin:auto;padding:0 6vw;max-width:980px;background:#f7f9f8;color:#0b2039;font:17px/1.6 system-ui}
+header,footer{display:flex;align-items:center;gap:14px;padding:28px 0}
+header a{margin-left:auto}img{border-radius:50%}a{color:#006958;text-underline-offset:5px}a:hover{color:#1456af}
+h1{font:normal clamp(42px,6vw,78px)/1.06 Georgia;letter-spacing:-.04em;max-width:850px;margin:7vh 0 28px}
+p{max-width:640px;color:#43566b}article{border-top:1px solid #c4d1d4;padding:34px 0;display:grid;grid-template-columns:24% auto}
+section{margin-top:64px}small{font:600 12px/2 monospace;color:#006958;letter-spacing:.12em}h2{margin:0;font-size:29px;letter-spacing:-.04em}nav{display:flex;flex-wrap:wrap;gap:8px 24px}footer{border-top:1px solid #c4d1d4;font-size:14px}
+@media(max-width:650px){article{display:block}body{font-size:16px}h2{margin-top:10px}}
+</style>
+<header><img width="44" height="44" src="wing.svg" alt=""><strong>FlyingPTT</strong><a href="https://github.com/FlyingPTT">GitHub ↗</a></header>
+<main><h1>Where did the video edit<br>first go wrong?</h1>
+<p>I study how AI agents use tools for video editing. I also build open-source software to track the cost of running agents.</p>
+<section aria-label="Selected projects">
+<article><small>01 / RESEARCH</small><div><h2>AV-Fail</h2>
+<p>A video-editing agent can make a mistake long before the final export. AV-Fail tests whether a model can find the first faulty tool call or recognize a clean trace.</p>
+<p>The controlled benchmark supports fault injection and offline score replay using Python 3.12 and its standard library.</p>
+<nav><a href="https://github.com/FlyingPTT/AV-Fail">Quick start ↗</a><a href="https://github.com/FlyingPTT/AV-Fail/tree/main/data">Data</a><a href="https://github.com/FlyingPTT/AV-Fail/tree/main/replay">Score replay</a><a href="https://github.com/FlyingPTT/AV-Fail/blob/main/CITATION.cff">Cite</a></nav></div></article>
+<article><small>02 / TOOLS</small><div><h2>dsh-session-cost</h2><p>See what each turn in DeepSeek Harness costs, including work delegated to subagents. Review daily spending and compare peak and off-peak rates.</p><a href="https://github.com/FlyingPTT/dsh-session-cost">Installation and usage ↗</a></div></article>
+</section></main><footer>FlyingPTT · Research and open-source tools</footer></html>
